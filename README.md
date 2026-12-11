@@ -351,7 +351,7 @@ Kiểm thử thủ công trên Chrome ở độ rộng 1280px (máy tính) và 3
 
 ## 🗓️ Lịch sử phát triển
 
-### v1.1.0 – 11/12/2026 · Hoàn thiện giao diện · _Trần Văn Hạnh_
+### Hoàn thiện giao diện · _Trần Văn Hạnh_
 - Thiết kế lại toàn bộ giao diện bằng SASS, thêm responsive cho 3 mốc màn hình
 - Cửa hàng: thêm banner, phần dịch vụ, footer, khung chờ tải, giỏ hàng dạng trượt, thông báo toast, hộp thông báo thanh toán
 - Quản trị: thêm sidebar, ô thống kê, lọc theo loại, form 2 cột có xem trước ảnh, hộp xác nhận xóa
@@ -359,7 +359,7 @@ Kiểm thử thủ công trên Chrome ở độ rộng 1280px (máy tính) và 3
 - Tách hàm dùng chung ra `asset/js/utils.js`
 - Sửa lỗi 2 sản phẩm (Galaxy Z Flip5, Galaxy A54) không hiện ảnh do sai tên file
 
-### v1.0.0 – 10/12/2026 · Chức năng cơ bản · _Gia Bảo_
+### Chức năng cơ bản · _Gia Bảo_
 - Khởi tạo cấu trúc thư mục `admin / customer / asset`, SASS 7-1
 - Tạo MockAPI và dữ liệu mẫu 8 sản phẩm
 - Cửa hàng: hiển thị, lọc, giỏ hàng, LocalStorage, thanh toán
