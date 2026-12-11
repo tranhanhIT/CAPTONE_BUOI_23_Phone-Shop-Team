@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phone Shop – Điện thoại chính hãng</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="asset/css/style.css" />
+</head>
+<body>
+  <!-- ====== HEADER ====== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo"><i class="fa-solid fa-mobile-screen-button"></i><strong>Phone<span>Shop</span></strong></a>
+
+      <nav class="nav" id="nav">
+        <a href="#home" class="active">Trang chủ</a>
+        <a href="#products">Sản phẩm</a>
+        <a href="#services">Dịch vụ</a>
+        <a href="#contact">Liên hệ</a>
+        <a href="admin/view/admin.html"><i class="fa-solid fa-user-gear"></i> Admin</a>
+      </nav>
+
+      <div class="header__actions">
+        <button id="cartBtn" class="icon-btn" onclick="toggleCart(true)" aria-label="Giỏ hàng">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span id="cartCount" class="icon-btn__count">0</span>
+        </button>
+        <button class="icon-btn menu-btn" onclick="toggleMenu()" aria-label="Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ====== HERO ====== -->
+  <section class="hero" id="home">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <span class="hero__tag"><i class="fa-solid fa-bolt"></i> Ưu đãi mùa mua sắm</span>
+        <h1>Điện thoại chính hãng <span>giá tốt nhất</span></h1>
+        <p>iPhone và Samsung đời mới, bảo hành 12 tháng, giao hàng miễn phí toàn quốc.</p>
+        <div class="hero__cta">
+          <a href="#products" class="btn btn--primary btn--lg">Mua ngay <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#services" class="btn btn--ghost btn--lg">Tìm hiểu thêm</a>
+        </div>
+        <div class="hero__stats">
+          <div><strong>100%</strong><span>Chính hãng</span></div>
+          <div><strong>12 tháng</strong><span>Bảo hành</span></div>
+          <div><strong>24/7</strong><span>Hỗ trợ</span></div>
+        </div>
+      </div>
+      <div class="hero__image">
+        <img src="asset/img/iphone-15-pro-max.jpg" alt="iPhone 15 Pro Max" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== DỊCH VỤ ====== -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="features">
+        <div class="feature">
+          <i class="fa-solid fa-truck-fast"></i>
+          <div><h4>Miễn phí vận chuyển</h4><p>Giao nhanh 2h nội thành</p></div>
+        </div>
+        <div class="feature">
+          <i class="fa-solid fa-shield-halved"></i>
+          <div><h4>Bảo hành 12 tháng</h4><p>1 đổi 1 trong 30 ngày</p></div>
+        </div>
+        <div class="feature">
+          <i class="fa-solid fa-rotate-left"></i>
+          <div><h4>Đổi trả dễ dàng</h4><p>Hoàn tiền nếu lỗi do nhà sản xuất</p></div>
+        </div>
+        <div class="feature">
+          <i class="fa-solid fa-credit-card"></i>
+          <div><h4>Thanh toán an toàn</h4><p>Hỗ trợ trả góp 0%</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== DANH SÁCH SẢN PHẨM ====== -->
+  <main class="section" id="products" style="padding-top: 0">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="section-head__sub">Sản phẩm nổi bật</p>
+          <h2>Danh sách điện thoại</h2>
+          <p id="productCount" class="section-head__count">Đang tải sản phẩm...</p>
+        </div>
+        <div class="toolbar">
+          <!-- Câu 4: lọc theo loại -->
+          <select id="selType" onchange="filterProducts()" aria-label="Lọc theo hãng">
+            <option value="all">Tất cả thương hiệu</option>
+            <option value="samsung">Samsung</option>
+            <option value="iphone">iPhone</option>
+          </select>
+        </div>
+      </div>
+      <div id="productList" class="product-grid"></div>
+    </div>
+  </main>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer" id="contact">
+    <div class="container footer__grid">
+      <div>
+        <a href="index.html" class="logo"><i class="fa-solid fa-mobile-screen-button"></i><strong>Phone<span>Shop</span></strong></a>
+        <p>Hệ thống bán lẻ điện thoại chính hãng, giá tốt, dịch vụ tận tâm.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Youtube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="Tiktok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Sản phẩm</h4>
+        <ul>
+          <li><a href="#products">iPhone</a></li>
+          <li><a href="#products">Samsung</a></li>
+          <li><a href="#products">Phụ kiện</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Hỗ trợ</h4>
+        <ul>
+          <li><a href="#services">Chính sách bảo hành</a></li>
+          <li><a href="#services">Chính sách đổi trả</a></li>
+          <li><a href="#services">Hướng dẫn mua hàng</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Liên hệ</h4>
+        <ul>
+          <li><i class="fa-solid fa-location-dot"></i>123 Đường ABC, TP. Hồ Chí Minh</li>
+          <li><i class="fa-solid fa-phone"></i>1900 1234</li>
+          <li><i class="fa-solid fa-envelope"></i>support@phoneshop.vn</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">© 2026 Phone Shop – Bài tập Capstone JS</div>
+  </footer>
+
+  <!-- ====== GIỎ HÀNG ====== -->
+  <div id="overlay" class="overlay" onclick="toggleCart(false)"></div>
+  <aside id="cartDrawer" class="cart" aria-label="Giỏ hàng">
+    <div class="cart__head">
+      <h3><i class="fa-solid fa-bag-shopping"></i> Giỏ hàng của bạn</h3>
+      <button class="icon-btn" onclick="toggleCart(false)" aria-label="Đóng"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="cart__body">
+      <table class="cart-table">
+        <tbody id="cartBody"></tbody>
+      </table>
+    </div>
+    <div class="cart__foot">
+      <div class="cart__row"><span>Số lượng sản phẩm</span><span id="cartQty">0</span></div>
+      <div class="cart__row"><span>Phí vận chuyển</span><span>Miễn phí</span></div>
+      <div class="cart__row cart__row--total"><span>Tổng tiền</span><strong id="cartTotal">$0</strong></div>
+      <div class="cart__actions">
+        <button class="btn" onclick="toggleCart(false)">Mua tiếp</button>
+        <button id="btnCheckout" class="btn btn--primary" onclick="checkout()">
+          <i class="fa-solid fa-credit-card"></i> Thanh toán
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ====== MODAL THANH TOÁN THÀNH CÔNG ====== -->
+  <div id="successModal" class="modal" onclick="if (event.target === this) closeModal('successModal')">
+    <div class="modal__box modal__box--sm">
+      <div class="modal__body modal__center">
+        <div class="modal__icon modal__icon--success"><i class="fa-solid fa-check"></i></div>
+        <h3>Thanh toán thành công!</h3>
+        <p id="successText">Cảm ơn bạn đã mua hàng.</p>
+        <button class="btn btn--primary btn--block" onclick="closeModal('successModal')">Tiếp tục mua sắm</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.6.8/axios.min.js"></script>
+  <script src="asset/js/config.js"></script>
+  <script src="asset/js/utils.js"></script>
+  <script src="customer/model/Product.js"></script>
+  <script src="customer/model/CartItem.js"></script>
+  <script src="customer/services/productService.js"></script>
+  <script src="customer/view/ui.js"></script>
+  <script src="customer/controller/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+  background: $card;
+  color: $text;
+  font-size: 14px;
+  font-family: inherit;
+  transition: border-color 0.2s, box-shadow 0.2s;
+
+  &:focus { outline: none; border-color: $primary; box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.12); }
+
+  &.is-invalid { border-color: $danger; }
+  &.is-invalid:focus { box-shadow: 0 0 0 4px rgba(220, 38, 38, 0.12); }
+}
+
+textarea { resize: vertical; }
+select { cursor: pointer; }
+
+// Ô nhập có icon bên trái
+.input-icon {
+  position: relative;
+
+  i { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: $muted; pointer-events: none; }
+  input { padding-left: 40px; }
+}
+
+// ====== FORM THÊM / SỬA SẢN PHẨM ======
+.form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+
+  @include mobile { grid-template-columns: 1fr; }
+
+  &__group { display: grid; gap: 6px; align-content: start; }
+  &__group--full { grid-column: 1 / -1; }
+
+  label { font-size: 13px; font-weight: 600; }
+  label .req { color: $danger; }
+
+  &__hint { font-size: 12px; color: $muted; }
+}
+
+.error { display: none; color: $danger; font-size: 12px; }
+
+.img-preview {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border: 1px dashed $border;
+  border-radius: $radius-sm;
+  background: #f8fafc;
+
+  img { width: 56px; height: 56px; object-fit: contain; mix-blend-mode: multiply; }
+  span { font-size: 12px; color: $muted; }
+}

@@ -1,0 +1,32 @@
+// ====== BIẾN DÙNG CHUNG ======
+// Màu sắc
+$primary: #4f46e5;
+$primary-dark: #4338ca;
+$primary-light: #eef2ff;
+$accent: #f97316;
+$success: #16a34a;
+$danger: #dc2626;
+$text: #0f172a;
+$muted: #64748b;
+$bg: #f8fafc;
+$card: #ffffff;
+$border: #e2e8f0;
+$dark: #0f172a;
+
+// Hình khối
+$radius: 16px;
+$radius-sm: 10px;
+$shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 8px 24px rgba(15, 23, 42, 0.06);
+$shadow-lg: 0 20px 40px rgba(15, 23, 42, 0.14);
+
+// Chữ
+$font: "Be Vietnam Pro", "Segoe UI", Arial, sans-serif;
+
+// Kích thước
+$header-h: 70px;
+$sidebar-w: 260px;
+
+// Breakpoint responsive
+$bp-laptop: 991.98px;
+$bp-tablet: 767.98px;
+$bp-mobile: 575.98px;
