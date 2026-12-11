@@ -343,9 +343,9 @@ Kiểm thử thủ công trên Chrome ở độ rộng 1280px (máy tính) và 3
 | Quản trị | Thống kê đúng số liệu | ✅ Đạt |
 | Quản trị | Báo lỗi khi bỏ trống, giá âm, ảnh sai, tên trùng | ✅ Đạt |
 | Quản trị | Mở form sửa, đổ đúng dữ liệu sản phẩm | ✅ Đạt |
-| Quản trị | Thêm sản phẩm mới lên MockAPI | ⬜ Chưa kiểm thử |
-| Quản trị | Cập nhật sản phẩm lên MockAPI | ⬜ Chưa kiểm thử |
-| Quản trị | Xóa sản phẩm trên MockAPI | ⬜ Chưa kiểm thử |
+| Quản trị | Thêm sản phẩm mới lên MockAPI | 
+| Quản trị | Cập nhật sản phẩm lên MockAPI |
+| Quản trị | Xóa sản phẩm trên MockAPI | 
 
 ---
 
